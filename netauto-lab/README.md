@@ -1,1 +1,7 @@
-<img width="1344" height="728" alt="Tab 1 widget" src="https://github.com/user-attachments/assets/1ea733ad-ac67-4d1f-a708-283dce4eb298" />
+<img width="906" height="425" alt="2026-12-07 16_38_21-Task Manager" src="https://github.com/user-attachments/assets/a9f44af3-fb4e-41ba-8455-813f72604ed9" />
+
+
+<img width="980" height="471" alt="image" src="https://github.com/user-attachments/assets/c3a80fcb-cf9e-44d7-91c7-3c0a32ecf98d" />
+
+
+<img width="574" height="289" alt="image" src="https://github.com/user-attachments/assets/2f371451-d08a-4707-912d-c9e99ed6e4d7" />
